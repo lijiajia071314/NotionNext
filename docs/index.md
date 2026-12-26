@@ -16,6 +16,9 @@ hero:
       text: 浏览主题
       link: /user-guide/themes/THEMES_CATALOG
     - theme: alt
+      text: 用户作品
+      link: /user-guide/showcase
+    - theme: alt
       text: 部署到 Vercel
       link: /user-guide/deploy-vercel
 
@@ -24,7 +27,7 @@ features:
     details: 文章、分类、标签、菜单和页面仍在 Notion 中维护，网站自动读取并渲染。
   - title: 从模板到上线
     details: 复制 Notion 模板、Fork 仓库、连接 Vercel，新手也能按步骤完成上线。
-  - title: 25 个内置主题
+  - title: 26 个内置主题
     details: 覆盖博客、文档、作品集、官网、相册、导航站和视觉展示等场景。
   - title: 面向长期运营
     details: 支持独立域名、SEO、Sitemap、RSS、评论、统计、搜索、广告和邮件订阅。
@@ -171,6 +174,17 @@ features:
 </section>
 
 <section class="nn-home-section">
+  <p class="nn-home-kicker">用户作品</p>
+  <h2>已经上线？欢迎把你的站点提交到作品墙</h2>
+  <p>
+    Showcase 收集真实的 NotionNext 站点，帮助新用户按场景选择主题，也让社区成员的博客、作品集、知识库和产品官网被更多人看到。
+  </p>
+  <p>
+    <a href="/user-guide/showcase">提交或查看用户作品</a>
+  </p>
+</section>
+
+<section class="nn-home-section">
   <p class="nn-home-kicker">常见问题</p>
   <h2>上线前最常被问到的几件事</h2>
   <div class="nn-faq-list">
@@ -190,5 +204,31 @@ features:
       <summary>应该先看哪些文档？</summary>
       <p>从 <a href="/user-guide/start-here">零基础开始</a>、<a href="/user-guide/deploy-vercel">Vercel 部署</a> 和 <a href="/user-guide/themes/THEMES_CATALOG">主题全览</a> 三篇开始就够了。</p>
     </details>
+    <details>
+      <summary>如何给 NotionNext 加上海外收款、AI 顾问或优化 SEO / AI 搜索引用？</summary>
+      <p>个人博客和知识库继续使用免费开源版即可；若需要商业官网套件或上线后深度排查搜索可见度，可先读 <a href="/user-guide/operations/commercialization-and-seo">商业化与 SEO/GEO 实践</a>，或直接前往 <a href="https://starter.tangly1024.com/#diagnosis?type=website" target="_blank" rel="noopener noreferrer">免费站点健康体检</a>、<a href="https://seo.tangly1024.com/" target="_blank" rel="noopener noreferrer">SEO &amp; GEO 体检台</a> 与 <a href="https://starter.tangly1024.com/#shelf" target="_blank" rel="noopener noreferrer">Tangly OS 商业套件 ($59)</a>。</p>
+    </details>
+  </div>
+</section>
+
+<section class="nn-home-section nn-home-compare">
+  <div>
+    <p class="nn-home-kicker">开源之外 · 商业化与增长工具</p>
+    <h2>开源版留给内容创作，商业工具帮你省下收银与 SEO 试错成本</h2>
+    <p>
+      90% 的个人博客和文档站点直接用开源版就够用；当你准备面向海外客户收费、自动交付安装包，或排查独立站为什么搜不到时，可以直接衔接官方商业工场。
+    </p>
+  </div>
+  <div class="nn-compare-grid">
+    <div class="nn-compare-card">
+      <span>上线后健康体检</span>
+      <strong>30 秒实抓 SEO &amp; AI 搜索可见度</strong>
+      <p>检查 canonical、JSON-LD、<code>llms.txt</code> 与转化路径短板。<a href="https://starter.tangly1024.com/#diagnosis?type=website" target="_blank" rel="noopener noreferrer">免费测一测 →</a> · <a href="https://seo.tangly1024.com/" target="_blank" rel="noopener noreferrer">SEO 体检台 ↗</a></p>
+    </div>
+    <div class="nn-compare-card nn-compare-card-strong">
+      <span>一人公司商业套件</span>
+      <strong>Tangly OS 商业官网与 Creem 自动交付</strong>
+      <p>开箱即用海外收款 Webhook、凭证签发、订单自助提取与源码脱敏包。<a href="https://starter.tangly1024.com/#shelf" target="_blank" rel="noopener noreferrer">查看 $59 / $149 套件 →</a></p>
+    </div>
   </div>
 </section>
