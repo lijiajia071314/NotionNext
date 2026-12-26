@@ -10,7 +10,7 @@ const WalineTotalCounter = ({ showIcon = true }) => {
 
   useEffect(() => {
     if (!walineServerUrl) return
-    fetch(${walineServerUrl}/api/total)
+    fetch(`${walineServerUrl}/api/total`)
       .then(res => res.json())
       .then(data => {
         if (data?.total_views !== undefined) {
