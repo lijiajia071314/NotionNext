@@ -147,7 +147,7 @@ class MyDocument extends Document {
         <script id="waline-stats-script" dangerouslySetInnerHTML={{
           __html: `
 (function() {
-  var WALINE_URL = 'https://waline-comment-ruby.vercel.app';
+  var WALINE_URL = 'https://comment.lijiajia0713.cn';
   function initStats() {
     var container = document.getElementById('waline-stats-container');
     if (!container) { setTimeout(initStats, 300); return; }
