@@ -23,7 +23,7 @@ const Footer = ({ title }) => {
         .<br />
         <BeiAnSite />
         <BeiAnGongAn />
-        <span id='waline-stats-container' data-waline-url='https://waline-comment-ruby.vercel.app' />
+        <span id='waline-stats-container' data-waline-url='https://comment.lijiajia0713.cn' />
         <h1 className='text-xs pt-4 text-light-400 dark:text-gray-400'>
           {title} {siteConfig('BIO') && <>|</>} {siteConfig('BIO')}
         </h1>
